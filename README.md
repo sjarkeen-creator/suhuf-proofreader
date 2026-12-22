@@ -20,3 +20,11 @@ Bug reports and pull requests are welcome. Use synthetic documents, not confiden
 
 ## License
 MIT. Third-party models and libraries retain their own licenses. Suhuf branding is not licensed for endorsement.
+
+## العربية
+
+أداة محلية تجريبية لتدقيق النصوص العربية في ملفات Word باستخدام Ollama، مع مراجعة بشرية للتصحيحات.
+
+## Türkçe
+
+Ollama ile Word dosyalarındaki Arapça metinleri yerel olarak düzelten deneysel araç. Düzeltmeler insan denetimi gerektirir.
