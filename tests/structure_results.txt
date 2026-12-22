@@ -1,0 +1,27 @@
+PASS  interrupted run stops and writes no output
+PASS  progress file kept
+PASS  resumes without redoing finished paragraphs
+PASS  original file untouched
+PASS  reject all = original text and run formatting
+PASS  accept all has corrections
+PASS  footnote and endnote corrected
+PASS  long paragraph split, nothing lost
+PASS  accept all: every paragraph exactly as expected
+PASS  split word keeps each letter's formatting
+PASS  images preserved
+PASS  hyperlinks preserved
+PASS  field marks preserved
+PASS  field codes preserved
+PASS  simple fields preserved
+PASS  footnote refs preserved
+PASS  endnote refs preserved
+PASS  image data identical
+PASS  hyperlink target and corrected link text
+PASS  progress kept while a reply is incomplete
+PASS  number change not applied
+PASS  incomplete reply not applied
+PASS  existing tracked paragraph untouched
+PASS  second run does not overwrite
+calls before interruption: 3, total: 21
+PASS  LibreOffice opens sample_مصحح.docx
+PASS  LibreOffice opens sample_تدقيق.docx
