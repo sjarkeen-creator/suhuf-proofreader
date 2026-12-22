@@ -1,0 +1,12 @@
+Third-party dependencies — Suhuf Proofreader
+
+The repository's MIT license applies to Suhuf's own code, not to separately installed dependencies or model weights.
+
+External prerequisites (not bundled by this repository):
+- Python: https://docs.python.org/3/license.html
+- python-docx: https://github.com/python-openxml/python-docx/blob/master/LICENSE
+- lxml: https://lxml.de/credits.html (includes underlying libxml2/libxslt notices)
+- Ollama: https://github.com/ollama/ollama/blob/main/LICENSE
+- Configured model: gemma4:12b; see https://ollama.com/library/gemma4 and the license supplied with the exact downloaded model. Do not assume the repository MIT license covers model weights.
+
+Dependency versions are not pinned in the installation instructions. Consult the license and notices accompanying the exact installed versions before redistribution. This inventory is not a certification of model availability or redistribution rights.
