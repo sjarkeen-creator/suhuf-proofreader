@@ -28,3 +28,7 @@ MIT. Third-party models and libraries retain their own licenses. Suhuf branding 
 ## Türkçe
 
 Ollama ile Word dosyalarındaki Arapça metinleri yerel olarak düzelten deneysel araç. Düzeltmeler insan denetimi gerektirir.
+
+## Screenshot
+
+![Proofreader command-line processing in progress](ChatGPT%20Image%20Dec%2022%2C%202026%2C%2008_11_09%20PM.png)
