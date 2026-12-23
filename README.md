@@ -1,5 +1,7 @@
 # Suhuf Proofreader v1.2
 
+**[Open the installation and download page](https://sjarkeen-creator.github.io/suhuf-proofreader/)**
+
 Experimental Arabic proofreading for Word (.docx) documents using Ollama and Gemma 4. Developed by Suhuf Printing & Publishing.
 
 ## Getting started
@@ -19,7 +21,7 @@ The tool produces a separate corrected document with tracked changes and a revie
 Bug reports and pull requests are welcome. Use synthetic documents, not confidential manuscripts. Do not commit generated documents or progress files.
 
 ## License
-MIT. Third-party models and libraries retain their own licenses. Suhuf branding is not licensed for endorsement.
+MIT. Third-party models and libraries retain their own licenses; see [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt). Suhuf branding is not licensed for endorsement.
 
 ## العربية
 
